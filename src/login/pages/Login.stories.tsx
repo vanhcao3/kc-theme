@@ -26,7 +26,7 @@ export const WithInvalidCredential: Story = {
                 messagesPerField: {
                     // NOTE: The other functions of messagesPerField are derived from get() and
                     // existsError() so they are the only ones that need to mock.
-                    existsError: (fieldName: string, ...otherFieldNames: string[]) => {0
+                    existsError: (fieldName: string, ...otherFieldNames: string[]) => {
                         const fieldNames = [fieldName, ...otherFieldNames];
                         return fieldNames.includes("username") || fieldNames.includes("password");
                     },

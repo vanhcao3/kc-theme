@@ -1,0 +1,35 @@
+@import url(./assets/fonts/geist/index.css);
+
+body {
+    font-family: Geist;
+}
+
+body.kcBodyClass {
+    background: url(./assets/img/vht-banner.jpg) no-repeat center center fixed;
+    background-size: cover;
+    min-width: 100%;
+}
+
+.pf-c-button.pf-m-primary {
+    --pf-c-button--m-primary--BackgroundColor: #f00434;
+    --pf-c-button--m-primary--hover--BackgroundColor: #ad0000;
+    border-radius: 5px !important;
+}
+
+.kcFormCardClass {
+    border-top: 5px solid red
+}
+
+
+/* @import url(./assets/fonts/Inter/inter.css);
+
+body {
+    font-family: Inter;
+}
+
+body.kcBodyClass {
+    background: url(./assets/img/vht-banner.jpg) no-repeat center center fixed;
+    background-size: cover;
+    min-width: 100%;
+} */
+
