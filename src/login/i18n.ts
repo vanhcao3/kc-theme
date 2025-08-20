@@ -8,7 +8,7 @@ const { useI18n, ofTypeI18n } = i18nBuilder
     .withExtraLanguages({
         vi: {
             //cspell: disable-next-line
-            label: "Tiếng Việt",
+            label: "vi",
             getMessages: () => import("./i18n.vi")
         }
     })

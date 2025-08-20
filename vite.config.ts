@@ -11,7 +11,7 @@ export default defineConfig({
         keycloakify({
             accountThemeImplementation: "none",
             keycloakVersionTargets: {
-                "22-to-25": true,
+                "22-to-25": false,
                 "all-other-versions": "ats-theme.jar"
             },
             startKeycloakOptions: {

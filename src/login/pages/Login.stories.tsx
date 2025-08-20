@@ -13,7 +13,7 @@ export default meta;
 type Story = StoryObj<typeof meta>;
 
 export const Default: Story = {
-    render: () => <KcPageStory />
+    render: () => <KcPageStory kcContext={{locale: { currentLanguageTag: "vi", }, }}/>
 };
 
 export const WithInvalidCredential: Story = {
@@ -22,6 +22,12 @@ export const WithInvalidCredential: Story = {
             kcContext={{
                 login: {
                     username: "johndoe"
+                },
+                locale: {
+                    currentLanguageTag: "vi",
+                },
+                realm: {
+                    internationalizationEnabled: true
                 },
                 messagesPerField: {
                     // NOTE: The other functions of messagesPerField are derived from get() and
@@ -46,7 +52,13 @@ export const WithoutRegistration: Story = {
     render: () => (
         <KcPageStory
             kcContext={{
-                realm: { registrationAllowed: false }
+                locale: {
+                    currentLanguageTag: "vi",
+                },
+                realm: { 
+                    registrationAllowed: false,
+                    internationalizationEnabled: true
+                }
             }}
         />
     )
@@ -56,6 +68,9 @@ export const WithoutRememberMe: Story = {
     render: () => (
         <KcPageStory
             kcContext={{
+                locale: {
+                    currentLanguageTag: "vi",
+                },
                 realm: { rememberMe: false }
             }}
         />
@@ -66,7 +81,10 @@ export const WithoutPasswordReset: Story = {
     render: () => (
         <KcPageStory
             kcContext={{
-                realm: { resetPasswordAllowed: false }
+                realm: { resetPasswordAllowed: false },
+                locale: {
+                    currentLanguageTag: "vi",
+                },
             }}
         />
     )
@@ -76,7 +94,10 @@ export const WithEmailAsUsername: Story = {
     render: () => (
         <KcPageStory
             kcContext={{
-                realm: { loginWithEmailAllowed: false }
+                realm: { loginWithEmailAllowed: false },
+                locale: {
+                    currentLanguageTag: "vi",
+                },
             }}
         />
     )
@@ -86,7 +107,10 @@ export const WithPresetUsername: Story = {
     render: () => (
         <KcPageStory
             kcContext={{
-                login: { username: "max.mustermann@mail.com" }
+                login: { username: "max.mustermann@mail.com" },
+                locale: {
+                    currentLanguageTag: "vi",
+                },
             }}
         />
     )
@@ -104,7 +128,10 @@ export const WithImmutablePresetUsername: Story = {
                 message: {
                     type: "info",
                     summary: "Please re-authenticate to continue"
-                }
+                },
+                locale: {
+                    currentLanguageTag: "vi",
+                },
             }}
         />
     )
@@ -114,6 +141,9 @@ export const WithSocialProviders: Story = {
     render: () => (
         <KcPageStory
             kcContext={{
+                locale: {
+                    currentLanguageTag: "vi",
+                },
                 social: {
                     displayInfo: true,
                     providers: [
@@ -212,7 +242,10 @@ export const WithoutPasswordField: Story = {
     render: () => (
         <KcPageStory
             kcContext={{
-                realm: { password: false }
+                realm: { password: false },
+                locale: {
+                    currentLanguageTag: "vi",
+                },
             }}
         />
     )
@@ -225,7 +258,10 @@ export const WithErrorMessage: Story = {
                 message: {
                     summary: "The time allotted for the connection has elapsed.<br/>The login process will restart from the beginning.",
                     type: "error"
-                }
+                },
+                locale: {
+                    currentLanguageTag: "vi",
+                },
             }}
         />
     )
@@ -236,6 +272,9 @@ export const WithOneSocialProvider: Story = {
         <KcPageStory
             {...args}
             kcContext={{
+                locale: {
+                    currentLanguageTag: "vi",
+                },
                 social: {
                     displayInfo: true,
                     providers: [
@@ -258,6 +297,9 @@ export const WithTwoSocialProviders: Story = {
         <KcPageStory
             {...args}
             kcContext={{
+                locale: {
+                    currentLanguageTag: "vi",
+                },
                 social: {
                     displayInfo: true,
                     providers: [
@@ -286,6 +328,9 @@ export const WithNoSocialProviders: Story = {
         <KcPageStory
             {...args}
             kcContext={{
+                locale: {
+                    currentLanguageTag: "vi",
+                },
                 social: {
                     displayInfo: true,
                     providers: []
@@ -299,6 +344,9 @@ export const WithMoreThanTwoSocialProviders: Story = {
         <KcPageStory
             {...args}
             kcContext={{
+                locale: {
+                    currentLanguageTag: "vi",
+                },
                 social: {
                     displayInfo: true,
                     providers: [
@@ -341,6 +389,9 @@ export const WithSocialProvidersAndWithoutRememberMe: Story = {
         <KcPageStory
             {...args}
             kcContext={{
+                locale: {
+                    currentLanguageTag: "vi",
+                },
                 social: {
                     displayInfo: true,
                     providers: [

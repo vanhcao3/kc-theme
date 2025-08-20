@@ -13,7 +13,7 @@ export default meta;
 type Story = StoryObj<typeof meta>;
 
 export const Default: Story = {
-    render: () => <KcPageStory />
+    render: () => <KcPageStory kcContext={{locale:{currentLanguageTag: "vi"}}}/>
 };
 
 /**
@@ -26,6 +26,7 @@ export const WithCustomLogoutMessage: Story = {
     render: () => (
         <KcPageStory
             kcContext={{
+                locale: { currentLanguageTag: "vi" },
                 url: {
                     logoutConfirmAction: "/mock-logout-action"
                 },

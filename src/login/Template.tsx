@@ -8,7 +8,7 @@ import { useInitialize } from "keycloakify/login/Template.useInitialize";
 import type { I18n } from "./i18n";
 import type { KcContext } from "./KcContext";
 
-import logoUrl from "./assets/img/logoViettel.png"
+import logoUrl from "./assets/img/c4i-sso-logo.png"
 
 export default function Template(props: TemplateProps<KcContext, I18n>) {
     const {
@@ -58,7 +58,7 @@ export default function Template(props: TemplateProps<KcContext, I18n>) {
             <div id="kc-header" className={kcClsx("kcHeaderClass")}>
                 <div id="kc-header-wrapper" className={kcClsx("kcHeaderWrapperClass")}>
                     {/* {msg("loginTitleHtml", realm.displayNameHtml)} */}
-                    <img src={logoUrl} width={350}/>
+                    <img className="logoClass" src={logoUrl} width={350}/>
                 </div>
             </div>
             <div className={kcClsx("kcFormCardClass")}>

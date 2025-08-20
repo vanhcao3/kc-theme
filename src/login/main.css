@@ -1,8 +1,16 @@
-@import url(./assets/fonts/geist/index.css);
+/* @import url(./assets/fonts/geist/index.css);
 
 body {
     font-family: Geist;
+} */
+
+
+@import url(./assets/fonts/Inter/inter.css);
+
+body {
+    font-family: Inter;
 }
+
 
 body.kcBodyClass {
     background: url(./assets/img/vht-banner.jpg) no-repeat center center fixed;
@@ -17,19 +25,32 @@ body.kcBodyClass {
 }
 
 .kcFormCardClass {
-    border-top: 5px solid red
+    border-top: 5px solid red;
+    border-radius: 10px;
 }
 
-
-/* @import url(./assets/fonts/Inter/inter.css);
-
-body {
-    font-family: Inter;
+.logoClass {
+    width: 25%;
 }
 
-body.kcBodyClass {
-    background: url(./assets/img/vht-banner.jpg) no-repeat center center fixed;
-    background-size: cover;
-    min-width: 100%;
-} */
+.login-pf-page {
+    max-width: 100%;
+}
+
+h1#kc-page-title {
+    width: 100%;
+}
+
+.kcLoginClass {
+    width: 100%;
+}
+
+.kcInfoAreaWrapperClass {
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+.card-pf {
+    max-width: 550px;
+}
 
