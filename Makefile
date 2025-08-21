@@ -7,4 +7,5 @@ release-local:
 release-dev:
 	rm -rf dist && rm -rf dist_keycloak
 	npm run build-keycloak-theme
-	cp dist_keycloak/ats-theme.jar ~/all-in-one/themes
+	docker build -t harbor.vht.vn/c4i/keycloak:26.2.0-custom .
+	docker push harbor.vht.vn/c4i/keycloak:26.2.0-custom
