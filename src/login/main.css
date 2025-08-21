@@ -13,9 +13,7 @@ body {
 
 
 body.kcBodyClass {
-    background: url(./assets/img/vht-banner.jpg) no-repeat center center fixed;
-    background-size: cover;
-    min-width: 100%;
+    background-color: #ffffff;
 }
 
 .pf-c-button.pf-m-primary {
@@ -24,13 +22,25 @@ body.kcBodyClass {
     border-radius: 5px !important;
 }
 
+/* Buttons and inputs to match clean, minimal look */
+.pf-c-button.pf-m-primary,
+.pf-c-button {
+    height: 44px;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="email"] {
+    height: 44px;
+    border-radius: 8px;
+}
+
 .kcFormCardClass {
-    border-top: 5px solid red;
-    border-radius: 10px;
+    border-radius: 12px;
 }
 
 .logoClass {
-    width: 25%;
+    width: 140px;
 }
 
 .login-pf-page {
@@ -52,5 +62,85 @@ h1#kc-page-title {
 
 .card-pf {
     max-width: 550px;
+}
+
+/* New split layout inspired by the provided screenshot */
+.auth-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    min-height: 100vh;
+}
+
+.auth-panel {
+    display: flex;
+    flex-direction: column;
+    padding: 48px 56px;
+}
+
+.auth-brand {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.auth-hero {
+    background: url(./assets/img/background.jpg) center/cover no-repeat;
+}
+
+/* Form card look */
+.kcFormCardClass {
+    background: #ffffff;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    padding: 32px;
+    max-width: 520px;
+}
+
+#kc-page-title {
+    font-size: 32px;
+    font-weight: 700;
+}
+
+/* Social section spacing like screenshot */
+#kc-social-providers {
+    margin-top: 16px;
+}
+
+.divider {
+    display: flex;
+    align-items: center;
+    text-transform: uppercase;
+    font-size: 12px;
+    color: #6b7280;
+    margin: 16px 0;
+}
+.divider:before,
+.divider:after {
+    content: "";
+    flex: 1;
+    border-bottom: 1px solid #e5e7eb;
+}
+.divider:not(:empty)::before { margin-right: .75em; }
+.divider:not(:empty)::after { margin-left: .75em; }
+
+.social-section ul { list-style: none; padding: 0; margin: 0; }
+.social-section li { margin-bottom: 8px; }
+.social-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    padding: 10px 14px;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+}
+.social-btn-label { font-weight: 600; }
+
+/* Responsive: stack on small screens */
+@media (max-width: 900px) {
+    .auth-layout {
+        grid-template-columns: 1fr;
+    }
+    .auth-hero { display:none; }
 }
 
